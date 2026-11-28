@@ -1,0 +1,12 @@
+{
+  "name": "coy-discover-server",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js",
+    "test": "node store.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
